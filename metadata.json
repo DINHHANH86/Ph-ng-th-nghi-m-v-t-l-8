@@ -1,0 +1,6 @@
+{
+  "name": "Physics 8 Virtual Lab Studio",
+  "description": "Hệ thống thiết kế câu lệnh thí nghiệm ảo Vật lý 8 chuẩn SGK Khoa học tự nhiên.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
